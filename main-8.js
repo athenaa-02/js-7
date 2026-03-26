@@ -21,6 +21,32 @@ if(number % 2 === 0){
 // console.log(pages)
 
 
-console.log(Math.floor(Math.random() * 10))\
+// console.log(Math.floor(Math.random() * 10))
 
+
+console.log(7 ** 3)
+console.log(Math.pow(7, 3))
+
+
+console.log(Math.sqrt(16))
+
+
+console.log(27 ** (1/3))
+console.log(Math.pow(27, 1/3))
+
+
+console.log(Math.min(12, 348, 123, 0, -12783 ));
+
+console.log(Math.max(234, 435,1, 354, -23))
+
+
+
+
+let num1 = 31
+
+
+
+let dice = Math.floor(Math.random() * 6) + 1
+
+console.log(dice)
 
