@@ -87,7 +87,7 @@ if(username === 'admin' && password === '1234'){
 
 //  order:    ()   ->     !    ->    &&   ->   ||
 
-// console.log(true && (false || (true && (!false || false))) && false)
+console.log(true && (false || (true && (!false || false))) && false)
 
 // if ((age >= 18 && hasID) || hasID)
 // if (hasID)
