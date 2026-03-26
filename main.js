@@ -87,7 +87,7 @@ if(username === 'admin' && password === '1234'){
 
 //  order:    ()   ->     !    ->    &&   ->   ||
 
-console.log(true && (false || (true && (!false || false))) && false)
+// console.log(true && (false || (true && (!false || false))) && false)
 
 // if ((age >= 18 && hasID) || hasID)
 // if (hasID)
@@ -104,7 +104,7 @@ let motionDetected = true;
 let isOwnerHome = true;
 
 if(isNight && motionDetected && (!isOwnerHome) ){
-    console.log('alarm')
+    // console.log('alarm')
 }
 
 
@@ -112,9 +112,39 @@ if(isNight && motionDetected && (!isOwnerHome) ){
 let hasKey = false;
 let knowsPassword = true;
 let isOwner = false;
-
+                                                                                         
 
 // door opens if:
 // has key AND knows password
 // OR owner 
 
+
+
+// console.log(Math.random() * 10)
+
+// console.log(Math.floor(Math.random() * 10))
+
+// console.log(Math.floor(6.3))
+// console.log(Math.ceil(6.3))
+// console.log(Math.round(6.5))
+
+
+
+let items = 23;
+let pages = Math.ceil(items / 10)
+
+
+
+
+
+// console.log(Math.random() * 10)
+
+
+
+// console.log(Math.floor(4.3))
+// console.log(Math.ceil(4.3))
+// console.log(Math.round(4.3))
+
+let randomNumber = Math.random() * 10
+
+console.log(Math.floor(randomNumber))
