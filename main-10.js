@@ -26,3 +26,34 @@ console.log(calculateSale(20))
 
 
 
+function sum(a, b) {
+ let result = a + b
+
+ return result
+}
+
+console.log(sum(12, 56))
+
+
+function greet(name) {
+  let sayHello = `Hello ${name}`
+
+  return sayHello
+}
+console.log(greet('natia'))
+
+
+
+let num = 34
+
+num > 0 ? console.log(greet('natia')) : console.log('uarkofiti ricxvia')
+
+// console.log(num)
+//    ? : 
+
+function getGrade(score) {
+  // 90+ → "A"
+  // 70-89 → "B"
+  // 50-69 → "C"
+  // below 50 → "F"
+}
